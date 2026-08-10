@@ -1,6 +1,7 @@
 # skills
 
-Personal Claude Code skills, written from things that actually went wrong.
+Claude Code skills for fixing bugs in other people's code. Each one was written
+after getting it wrong first, and the mistakes are in the skill.
 
 | Skill | Use when |
 |---|---|
@@ -10,17 +11,21 @@ Personal Claude Code skills, written from things that actually went wrong.
 
 ## Install
 
-Skills are picked up from `~/.claude/skills/`. Symlink them so edits here apply
-everywhere:
+As a plugin:
+
+```
+/plugin marketplace add TerrorSquad/skills
+/plugin install upstream-skills@upstream-skills
+```
+
+Or clone and symlink, which is easier if you want to edit them:
 
 ```bash
-for d in */; do
+git clone https://github.com/TerrorSquad/skills
+cd skills && for d in */; do
   ln -sfn "$PWD/${d%/}" "$HOME/.claude/skills/${d%/}"
 done
 ```
-
-Or copy `cp -R <skill> ~/.claude/skills/` if you would rather they not move
-under you.
 
 ## Where these came from
 

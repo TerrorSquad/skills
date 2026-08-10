@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "upstream-skills",
+  "description": "Skills for fixing bugs in other people's code.",
+  "owner": {
+    "name": "Goran Ninković",
+    "url": "https://github.com/TerrorSquad"
+  },
+  "plugins": [
+    {
+      "name": "upstream-skills",
+      "description": "Upstream triage and PRs, SSR hydration debugging, and searching past Claude Code sessions.",
+      "source": "./",
+      "category": "workflow"
+    }
+  ]
+}

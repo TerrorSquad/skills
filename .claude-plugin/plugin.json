@@ -1,0 +1,9 @@
+{
+  "name": "upstream-skills",
+  "version": "0.1.0",
+  "description": "Skills for fixing bugs in other people's code: upstream triage and PRs, SSR hydration debugging, and searching past sessions.",
+  "author": {
+    "name": "Goran Ninković",
+    "url": "https://github.com/TerrorSquad"
+  }
+}
