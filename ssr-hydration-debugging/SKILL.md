@@ -72,7 +72,7 @@ Compare the HTML.
 ## Fixing
 
 The durable fix is **one side of the pair records the real rendered value, and
-the other side reads it back** — instead of both sides recomputing from a shared
+the other side reads it back**, instead of both sides recomputing from a shared
 seed that can drift.
 
 Prefer that over:
