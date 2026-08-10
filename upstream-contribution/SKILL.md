@@ -169,7 +169,15 @@ your branch, `git stash` only reverts uncommitted edits and your "fails without
 the fix" check silently becomes a no-op. Use `git show <base>:<path>` instead.
 
 Reply to every point, including the ones you decline, with the reason and the
-evidence. A refusal that shows the counts is more persuasive than a fix.
+evidence. A refusal that shows the counts is more persuasive than a fix. Keep
+replies to a paragraph per point.
+
+Do not cite commit SHAs in comments. A later squash or amend orphans them, and
+the reply then points at a commit nobody can find. Say what changed instead.
+
+Comments are part of the PR's text budget. When you rewrite history or trim the
+body, re-read what you already posted: it can contradict the current diff or
+reference commits that no longer exist.
 
 ## Phase 6 — After
 
