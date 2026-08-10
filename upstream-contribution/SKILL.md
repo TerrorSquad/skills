@@ -110,8 +110,23 @@ Body structure that works:
 ## Breaking      only if it is
 ```
 
-Write it as a person. No em dashes, no marketing voice, no bullet lists of
-adjectives. Short sentences that a maintainer can skim in thirty seconds.
+**Keep it short.** Aim for 200-300 words. A maintainer should get it in thirty
+seconds. Cut anything that restates the diff, narrates how you found the bug, or
+explains a decision nobody questioned. Evidence earns its space: an id that does
+not resolve, a before/after count, a spec line. Prose about the evidence does
+not.
+
+Short is not terse. Say "the panel keeps its server id" rather than "SSR/CSR id
+skew" — plain words in full sentences, just fewer of them. If a reader has to
+reread a phrase to parse it, it was compressed too far.
+
+Write it as a person. No em dashes, no marketing voice, no adjective lists.
+
+**Commits: conventional-commit title only, no body.** `fix(tabs): point
+aria-controls at the rendered content id` is the whole message. The PR body
+carries the explanation, and repeating it in the commit just doubles what
+reviewers read. Squash to one commit per logical change rather than shipping a
+"fix review feedback" commit alongside the original.
 
 **Signed commits:** some projects require them. Check before pushing rather
 than after a bot rejects the PR. Signing is global config, so set it once:
