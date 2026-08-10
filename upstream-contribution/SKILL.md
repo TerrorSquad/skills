@@ -41,6 +41,12 @@ filing it as a defect.
 Build a minimal project from scratch, outside the user's repo. Not a copy of
 their app, the smallest thing that shows the defect.
 
+**Reproduce the user's exact input, not your theory of it.** If they paste two
+samples and say one works, diff those two strings and start from the difference.
+A repro built from your mental model of the bug tests your model, and passing it
+proves nothing about their case. This is the single cheapest way to be wrong
+with confidence.
+
 If it does not reproduce minimally, **do not guess at a fix**. Go back to the
 user's real app and instrument it until you know why the minimal case differs.
 The gap between them is the actual bug.
@@ -69,8 +75,13 @@ Get a clean A/B: unpatched fails, patched passes, same command.
 - **Add a regression test, and prove it fails without the fix.** Stash the fix,
   run the test, watch it fail, unstash. A test that passes either way is worth
   nothing.
-- **Run their gates**, whatever CI runs: lint, typecheck, full suite. Report
-  exit codes, not impressions.
+- **Run their gates**, whatever CI runs: lint, typecheck, full suite, build.
+  Report exit codes, not impressions. `build` often runs `type-check` first and
+  is the gate a test-only run misses.
+- **Match their comment density.** Measure it rather than guessing: count
+  comment lines against code lines in the file you are editing and its
+  neighbours. A three-line explanation in a file whose comments are all
+  single-line terse one-liners reads as noise, however true it is.
 - **Flag breaking changes yourself.** If you changed an exported type or
   signature, say so in the PR and offer the non-breaking variant.
 
@@ -100,7 +111,27 @@ are indifferent; a few will reject on sight. Default to the user's own name.
 fork, pushing a branch, or opening a PR. Approval for one is not approval for
 the next.
 
-## Phase 5 — After
+## Phase 5 — Review feedback
+
+Automated reviewers (CodeRabbit and friends) mix real findings with rules that
+do not apply. Check each claim against the repo before acting:
+
+- **A finding about behaviour**: verify it is reachable. Write the failing test
+  first. If it passes unchanged, the finding is theoretical, and saying so with
+  evidence is a better answer than machinery nobody needs.
+- **A finding citing "coding guidelines"**: check what the code actually does.
+  A `CLAUDE.md` naming one test library while 66 files use another means the
+  guideline is aspirational. Consistency with the file you are editing usually
+  wins, and offering a separate standardising PR is the graceful out.
+
+**Verify against the base branch, not a stash.** Once the fix is committed on
+your branch, `git stash` only reverts uncommitted edits and your "fails without
+the fix" check silently becomes a no-op. Use `git show <base>:<path>` instead.
+
+Reply to every point, including the ones you decline, with the reason and the
+evidence. A refusal that shows the counts is more persuasive than a fix.
+
+## Phase 6 — After
 
 The user's local workaround stays until the fix lands **and** ships in a release
 their dependency tree picks up. Say that explicitly. If their workaround has two
