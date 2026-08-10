@@ -72,9 +72,18 @@ Get a clean A/B: unpatched fails, patched passes, same command.
   surrounding code needs no defending.
 - **Smallest change that fixes the cause**, not the symptom. If you are
   rewriting an attribute after render, you are patching a symptom.
-- **Add a regression test, and prove it fails without the fix.** Stash the fix,
-  run the test, watch it fail, unstash. A test that passes either way is worth
-  nothing.
+- **Add a regression test, and prove it fails without the fix.** Restore the
+  base version of the source file, run the test, watch it fail, put it back. A
+  test that passes either way is worth nothing.
+- **Write the test in the repo's voice.** Read the neighbouring tests first and
+  copy three things: the naming pattern (`should render X when Y`, not a prose
+  sentence), the fixture vocabulary (if every test says `Hello World` and
+  `John Doe`, use those, not the strings from the bug report), and what they
+  assert on. Carrying your reproduction's fixtures into their suite is the
+  tell that the test came from outside.
+- **Assert the actual defect, not just the new behaviour.** A spy that fires is
+  weaker than a spy that fires plus the mangled output it warns about, which
+  documents the bug for the next reader.
 - **Run their gates**, whatever CI runs: lint, typecheck, full suite, build.
   Report exit codes, not impressions. `build` often runs `type-check` first and
   is the gate a test-only run misses.
@@ -103,6 +112,22 @@ Body structure that works:
 
 Write it as a person. No em dashes, no marketing voice, no bullet lists of
 adjectives. Short sentences that a maintainer can skim in thirty seconds.
+
+**Signed commits:** some projects require them. Check before pushing rather
+than after a bot rejects the PR. Signing is global config, so set it once:
+
+```bash
+ssh-keygen -t ed25519 -f ~/.ssh/id_ed25519_signing -N ""
+git config --global gpg.format ssh
+git config --global user.signingkey ~/.ssh/id_ed25519_signing.pub
+git config --global commit.gpgsign true
+```
+
+The key must also be registered on the forge **as a signing key**; an auth key
+with the same bytes does not count, and GitHub reports `unknown_key` until it
+is. Re-signing existing commits is
+`git rebase --exec 'git commit --amend --no-edit -S' <base>`, which rewrites
+hashes but changes no content, so diff against the pushed branch to prove it.
 
 **Attribution:** ask before adding AI co-authorship trailers. Some maintainers
 are indifferent; a few will reject on sight. Default to the user's own name.
