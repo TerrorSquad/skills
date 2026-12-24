@@ -10,6 +10,7 @@ after getting it wrong first, and the mistakes are in the skill.
 | [ssr-hydration-debugging](ssr-hydration-debugging/SKILL.md) | Something works in dev and breaks in a production SSR build |
 | [transcript-archaeology](transcript-archaeology/SKILL.md) | Finding a bug, decision, or workaround from a past session |
 | [product-branding](product-branding/SKILL.md) | Giving a new product a name, look, logo, social image, landing page and launch post |
+| [web-app-speed](web-app-speed/SKILL.md) | A web app that loads slowly, serves too much, or stutters |
 
 `upstream-triage` hands off to `upstream-pr`. The others stand alone.
 
