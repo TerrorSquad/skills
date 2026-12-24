@@ -9,8 +9,9 @@ after getting it wrong first, and the mistakes are in the skill.
 | [upstream-pr](upstream-pr/SKILL.md) | Opening the PR: conventions, signing, body, review replies |
 | [ssr-hydration-debugging](ssr-hydration-debugging/SKILL.md) | Something works in dev and breaks in a production SSR build |
 | [transcript-archaeology](transcript-archaeology/SKILL.md) | Finding a bug, decision, or workaround from a past session |
+| [product-branding](product-branding/SKILL.md) | Giving a new product a name, look, logo, social image, landing page and launch post |
 
-`upstream-triage` hands off to `upstream-pr`. The other two stand alone.
+`upstream-triage` hands off to `upstream-pr`. The others stand alone.
 
 ## Install
 
