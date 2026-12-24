@@ -16,7 +16,9 @@ The product decides the form. Two products taken through this skill should not l
 - **Never invent** a number, quote, customer, logo of a user, or feature. Unknown is an open question.
 - **Gates:** the owner approves the sentence, the name and the mark before anything is built on them. Show options,
   recommend one, say its risk.
-- **Audit mode:** for an existing product, run `scripts/check.py <url>`, screenshot every public page and the app
+- **Checklist:** put [assets/checklist.md](assets/checklist.md) into `docs/brand.md` first and work from it. Asked to
+  "do the branding", this is the list of what to do; report what stayed open and why.
+- **Audit mode:** for an existing product, run `scripts/doctor.py --repo . <url>`, screenshot every public page and the app
   side by side, and report gaps by phase before changing anything.
 
 ## Phases
@@ -31,11 +33,11 @@ The product decides the form. Two products taken through this skill should not l
 | 6 | Landing page and public pages | live pages | [references/pages.md](references/pages.md) |
 | 7 | Social preview and images | HTML sources and PNGs | [references/pages.md](references/pages.md#social-preview) |
 | 8 | Launch | press kit, posts, order of posting | [references/launch.md](references/launch.md) |
-| 9 | Verify | `check.py` clean, side-by-side screenshots | below |
+| 9 | Verify | `doctor.py` clean, side-by-side screenshots | below |
 
 ## Done means
 
-- `python3 scripts/check.py https://the.site/` reports no failures.
+- `python3 scripts/doctor.py --repo . https://the.site/` reports no failures and no open checklist item.
 - Every public page, the app and the social image are screenshotted light, dark and phone, and look like one product.
 - A stranger can say what it is and for whom after five seconds on the first screen.
 - The landing page could not be handed to another product by swapping the name.
