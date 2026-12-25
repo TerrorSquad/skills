@@ -31,7 +31,8 @@
         "./web-app-speed",
         "./product-branding",
         "./ssr-hydration-debugging",
-        "./changelog"
+        "./changelog",
+        "./design-review"
       ]
     }
   ]
