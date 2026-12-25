@@ -24,6 +24,7 @@ first, and the mistakes are in the skill.
 | [design-review](design-review/SKILL.md) | Reviewing how an app or site looks, from screenshots |
 | [release](release/SKILL.md) | Taking finished work to production and checking what is live |
 | [newcomer](newcomer/SKILL.md) | Seeing how the first five minutes go for a new user |
+| [site-check](site-check/SKILL.md) | Checking a live site before or after launch |
 
 ## Install
 

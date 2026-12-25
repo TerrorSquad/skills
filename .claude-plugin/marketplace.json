@@ -34,7 +34,8 @@
         "./changelog",
         "./design-review",
         "./release",
-        "./newcomer"
+        "./newcomer",
+        "./site-check"
       ]
     }
   ]
