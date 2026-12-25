@@ -22,6 +22,7 @@ first, and the mistakes are in the skill.
 | [ssr-hydration-debugging](ssr-hydration-debugging/SKILL.md) | Something works in dev and breaks in a production SSR build |
 | [changelog](changelog/SKILL.md) | Finishing a change users will notice, or writing release notes |
 | [design-review](design-review/SKILL.md) | Reviewing how an app or site looks, from screenshots |
+| [release](release/SKILL.md) | Taking finished work to production and checking what is live |
 
 ## Install
 

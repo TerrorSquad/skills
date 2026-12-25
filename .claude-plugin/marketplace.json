@@ -32,7 +32,8 @@
         "./product-branding",
         "./ssr-hydration-debugging",
         "./changelog",
-        "./design-review"
+        "./design-review",
+        "./release"
       ]
     }
   ]
