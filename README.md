@@ -21,6 +21,7 @@ first, and the mistakes are in the skill.
 | [product-branding](product-branding/SKILL.md) | Giving a new product a name, look, logo, social image, landing page and launch post |
 | [ssr-hydration-debugging](ssr-hydration-debugging/SKILL.md) | Something works in dev and breaks in a production SSR build |
 | [changelog](changelog/SKILL.md) | Finishing a change users will notice, or writing release notes |
+| [app-kickoff](app-kickoff/SKILL.md) | Starting a new app from an idea: name check, roadmap, generated project |
 | [design-review](design-review/SKILL.md) | Reviewing how an app or site looks, from screenshots |
 | [release](release/SKILL.md) | Taking finished work to production and checking what is live |
 | [newcomer](newcomer/SKILL.md) | Seeing how the first five minutes go for a new user |

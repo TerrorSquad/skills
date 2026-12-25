@@ -22,12 +22,13 @@
     },
     {
       "name": "web",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "description": "Skills for building and running web projects.",
       "source": "./",
       "strict": false,
       "category": "development",
       "skills": [
+        "./app-kickoff",
         "./web-app-speed",
         "./product-branding",
         "./ssr-hydration-debugging",
