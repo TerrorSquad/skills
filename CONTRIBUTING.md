@@ -24,6 +24,9 @@ description: What it does, then "Use when ..." with the phrases a user would act
 ---
 ```
 
+List the new directory under one plugin in `.claude-plugin/marketplace.json`,
+or installing the plugin leaves it out. `python3 check.py` checks this.
+
 The `description` is what the model matches against, so write the triggers as
 real sentences someone would say, not keywords.
 
@@ -43,7 +46,7 @@ Conventional commits, title only, no body. Squash to one commit per change.
 ## Releases
 
 Semver, tagged `vX.Y.Z`, with a matching `CHANGELOG.md` entry and a version bump
-in `.claude-plugin/plugin.json`.
+of the plugin in `.claude-plugin/marketplace.json`.
 
 - **patch** - wording, fixes, clarifications
 - **minor** - a new skill, or new guidance in an existing one
