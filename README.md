@@ -21,6 +21,7 @@ first, and the mistakes are in the skill.
 | [product-branding](product-branding/SKILL.md) | Giving a new product a name, look, logo, social image, landing page and launch post |
 | [ssr-hydration-debugging](ssr-hydration-debugging/SKILL.md) | Something works in dev and breaks in a production SSR build |
 | [changelog](changelog/SKILL.md) | Finishing a change users will notice, or writing release notes |
+| [design-review](design-review/SKILL.md) | Reviewing how an app or site looks, from screenshots |
 
 ## Install
 
