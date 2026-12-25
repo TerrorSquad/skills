@@ -14,7 +14,11 @@
       "source": "./",
       "strict": false,
       "category": "workflow",
-      "skills": ["./upstream-triage", "./upstream-pr", "./transcript-archaeology"]
+      "skills": [
+        "./upstream-triage",
+        "./upstream-pr",
+        "./transcript-archaeology"
+      ]
     },
     {
       "name": "web",
@@ -23,7 +27,12 @@
       "source": "./",
       "strict": false,
       "category": "development",
-      "skills": ["./web-app-speed", "./product-branding", "./ssr-hydration-debugging"]
+      "skills": [
+        "./web-app-speed",
+        "./product-branding",
+        "./ssr-hydration-debugging",
+        "./changelog"
+      ]
     }
   ]
 }
