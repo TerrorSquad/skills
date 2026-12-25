@@ -23,6 +23,7 @@ first, and the mistakes are in the skill.
 | [changelog](changelog/SKILL.md) | Finishing a change users will notice, or writing release notes |
 | [design-review](design-review/SKILL.md) | Reviewing how an app or site looks, from screenshots |
 | [release](release/SKILL.md) | Taking finished work to production and checking what is live |
+| [newcomer](newcomer/SKILL.md) | Seeing how the first five minutes go for a new user |
 
 ## Install
 
