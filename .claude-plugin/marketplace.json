@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "upstream-skills",
-  "description": "Skills for fixing bugs in other people's code.",
+  "description": "Skills for web projects, and for fixing bugs in other people's code.",
   "owner": {
     "name": "Goran Ninković",
     "url": "https://github.com/TerrorSquad"
@@ -9,9 +9,21 @@
   "plugins": [
     {
       "name": "upstream-skills",
-      "description": "Upstream triage and PRs, SSR hydration debugging, and searching past Claude Code sessions.",
+      "version": "1.0.0",
+      "description": "Upstream triage and PRs, and searching past Claude Code sessions.",
       "source": "./",
-      "category": "workflow"
+      "strict": false,
+      "category": "workflow",
+      "skills": ["./upstream-triage", "./upstream-pr", "./transcript-archaeology"]
+    },
+    {
+      "name": "web",
+      "version": "1.0.0",
+      "description": "Skills for building and running web projects.",
+      "source": "./",
+      "strict": false,
+      "category": "development",
+      "skills": ["./web-app-speed", "./product-branding", "./ssr-hydration-debugging"]
     }
   ]
 }

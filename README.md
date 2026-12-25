@@ -1,18 +1,25 @@
 # skills
 
-Claude Code skills for fixing bugs in other people's code. Each one was written
-after getting it wrong first, and the mistakes are in the skill.
+Claude Code skills in two plugins. Each one was written after getting it wrong
+first, and the mistakes are in the skill.
+
+## `upstream-skills`: fixing bugs in other people's code
 
 | Skill | Use when |
 |---|---|
 | [upstream-triage](upstream-triage/SKILL.md) | Deciding whether a bug is really in the dependency, then reproducing and fixing it |
 | [upstream-pr](upstream-pr/SKILL.md) | Opening the PR: conventions, signing, body, review replies |
-| [ssr-hydration-debugging](ssr-hydration-debugging/SKILL.md) | Something works in dev and breaks in a production SSR build |
 | [transcript-archaeology](transcript-archaeology/SKILL.md) | Finding a bug, decision, or workaround from a past session |
-| [product-branding](product-branding/SKILL.md) | Giving a new product a name, look, logo, social image, landing page and launch post |
-| [web-app-speed](web-app-speed/SKILL.md) | A web app that loads slowly, serves too much, or stutters |
 
-`upstream-triage` hands off to `upstream-pr`. The others stand alone.
+`upstream-triage` hands off to `upstream-pr`.
+
+## `web`: web projects
+
+| Skill | Use when |
+|---|---|
+| [web-app-speed](web-app-speed/SKILL.md) | A web app that loads slowly, serves too much, or stutters |
+| [product-branding](product-branding/SKILL.md) | Giving a new product a name, look, logo, social image, landing page and launch post |
+| [ssr-hydration-debugging](ssr-hydration-debugging/SKILL.md) | Something works in dev and breaks in a production SSR build |
 
 ## Install
 
@@ -21,6 +28,18 @@ As a plugin:
 ```
 /plugin marketplace add TerrorSquad/skills
 /plugin install upstream-skills@upstream-skills
+/plugin install web@upstream-skills
+```
+
+To have a project ask for the `web` plugin, put this in its `.claude/settings.json`:
+
+```json
+{
+  "extraKnownMarketplaces": {
+    "upstream-skills": { "source": { "source": "github", "repo": "TerrorSquad/skills" } }
+  },
+  "enabledPlugins": { "web@upstream-skills": true }
+}
 ```
 
 Or clone and symlink, which is easier if you want to edit them:
