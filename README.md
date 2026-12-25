@@ -25,6 +25,7 @@ first, and the mistakes are in the skill.
 | [release](release/SKILL.md) | Taking finished work to production and checking what is live |
 | [newcomer](newcomer/SKILL.md) | Seeing how the first five minutes go for a new user |
 | [site-check](site-check/SKILL.md) | Checking a live site before or after launch |
+| [web-security](web-security/SKILL.md) | Adding or reviewing sign-in, access rules, routes or webhooks |
 
 ## Install
 

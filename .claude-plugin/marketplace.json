@@ -35,7 +35,8 @@
         "./design-review",
         "./release",
         "./newcomer",
-        "./site-check"
+        "./site-check",
+        "./web-security"
       ]
     }
   ]
