@@ -9,7 +9,7 @@
   "plugins": [
     {
       "name": "upstream-skills",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Upstream triage and PRs, and searching past Claude Code sessions.",
       "source": "./",
       "strict": false,
@@ -22,7 +22,7 @@
     },
     {
       "name": "web",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Skills for building and running web projects.",
       "source": "./",
       "strict": false,
